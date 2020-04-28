@@ -1,0 +1,16 @@
+
+- Correct writing support (errors in the odd frame);
+
+- Add clock support;
+
+- Split monolithic source;
+
+- Correct PocketStation writing (actually unsupported);
+
+- Make possible write only changed frame for improve lifetime of memorycard;
+
+- Understand why there is the problem if send cmd in sequence;
+
+- Test under other libusb O.S. (MacOSX, Android, OpenBSD/NetBSD, Haiku);
+
+- add the source directly on pcsx-r project?
